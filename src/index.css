@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Purple+Purse&family=Rouge+Script&display=swap');
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+}
+
+@theme {
+  --font-script: 'Rouge Script', cursive, sans-serif;
+  --font-purple: 'Purple Purse', cursive, sans-serif;
+}
+
+body {
+  width: 100vw;
+  height: 100vh;
+  font-family: var(--font-purple);
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.45)),
+    url(/stars.jpg);
+  background-size: cover;
+}
