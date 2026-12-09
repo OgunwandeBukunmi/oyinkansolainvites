@@ -38,14 +38,15 @@ export default function Invite() {
   useEffect(() => {
     if (!id) {
       navigate("/noinvite")
-      return
+      return;
     }
+    const invitedId = id
 
     async function getInvite() {
       try {
         setIsLoading(true)
 
-        const docRef = doc(db, "Invites", id)
+        const docRef = doc(db, "Invites", invitedId)
         const docSnap = await getDoc(docRef)
 
         if (!docSnap.exists()) {
