@@ -29,9 +29,9 @@ export default function Invite() {
   const navigate = useNavigate()
   const inviteCardRef = useRef<HTMLElement>(null)
   const [isDownloading, setIsDownloading] = useState(false)
-  const [inviteInfo, setInviteInfo] = useState<{ id: string, name: string, message: string, createdAt: Date }>(null)
+  const [inviteInfo, setInviteInfo] = useState<{ id: string, name: string, message: string, createdAt: Date } | null>(null)
   const [isLoading, setIsLoading] = useState(true)
-  const [error, setError] = useState(null)
+  const [error, setError] = useState("")
   const nameRef = useRef<HTMLHeadingElement>(null)
   const messageRef = useRef<HTMLHeadingElement>(null)
 

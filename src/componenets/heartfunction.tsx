@@ -14,7 +14,7 @@ import { motion } from "framer-motion";
 import { useState, useEffect } from "react";
 
 // ─── Heart math ──────────────────────────────────────────────────────────────
-function heartPoint(t) {
+function heartPoint(t: number) {
     const x = 16 * Math.pow(Math.sin(t), 3);
     const y = -(
         13 * Math.cos(t) -
@@ -56,11 +56,17 @@ export default function HeartGallery({
     imageSize = 80,
     /** pulse the whole heart every N ms; set 0 to disable */
     pulseInterval = 3000,
+}: {
+    images: string[],
+    containerWidth: number,
+    containerHeight: number,
+    imageSize: number,
+    pulseInterval: number
 }) {
     const rawPositions = generateHeartPositions(images.length);
     const positions = normalize(rawPositions, containerWidth, containerHeight);
 
-    const [hoveredIndex, setHoveredIndex] = useState(null);
+    const [hoveredIndex, setHoveredIndex] = useState<null | number>(null);
     const [pulse, setPulse] = useState(false);
 
     // Periodic heart-pulse
