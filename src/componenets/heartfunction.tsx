@@ -58,10 +58,10 @@ export default function HeartGallery({
     pulseInterval = 3000,
 }: {
     images: string[],
-    containerWidth: number,
-    containerHeight: number,
-    imageSize: number,
-    pulseInterval: number
+    containerWidth?: number,
+    containerHeight?: number,
+    imageSize?: number,
+    pulseInterval?: number
 }) {
     const rawPositions = generateHeartPositions(images.length);
     const positions = normalize(rawPositions, containerWidth, containerHeight);
