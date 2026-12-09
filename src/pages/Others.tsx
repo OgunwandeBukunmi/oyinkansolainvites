@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 export default function Others() {
     return (
         <section className="min-h-dvh w-full flex items-center justify-center p-3 md:p-6">
-            <main className="relative overflow-hidden w-full min-h-[calc(100dvh-1.5rem)] md:min-h-[540px] md:max-w-[600px] bg-[url('/3.jpg')] bg-cover bg-center text-white rounded-2xl border border-white/15 shadow-2xl flex flex-col">
+            <main className="relative overflow-hidden w-full min-h-[calc(100dvh-1.5rem)] md:min-h-[540px] md:max-w-[600px] bg-[url('/3.webp')] bg-cover bg-center text-white rounded-2xl border border-white/15 shadow-2xl flex flex-col">
                 <div
                     className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/65 to-black/85"
                     aria-hidden="true"

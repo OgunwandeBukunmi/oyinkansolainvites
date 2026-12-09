@@ -209,7 +209,7 @@ export default function Home() {
           </div>
         )}
 
-        <main className="relative overflow-hidden w-full min-h-[calc(100dvh-1.5rem)] md:min-h-[540px] md:max-w-[600px] bg-[url('/3.jpg')] bg-cover bg-center text-white rounded-2xl border border-white/15 shadow-2xl flex flex-col">
+        <main className="relative overflow-hidden w-full min-h-[calc(100dvh-1.5rem)] md:min-h-[540px] md:max-w-[600px] bg-[url('/3.webp')] bg-cover bg-center text-white rounded-2xl border border-white/15 shadow-2xl flex flex-col">
           <div
             className="absolute inset-0 bg-gradient-to-b from-black/65 via-black/60 to-black/80"
             aria-hidden="true"

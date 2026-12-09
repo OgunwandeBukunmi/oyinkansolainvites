@@ -224,26 +224,26 @@ export default function Invite() {
       <div className="image-slideshow fixed inset-0 z-30 overflow-hidden bg-[#252321]">
         <div className="absolute inset-0 flex items-center justify-center">
           <img
-            src="/2.jpg"
+            src="/2.webp"
             alt=""
             className="h-full w-full object-cover md:object-contain object-center"
           />
         </div>
         <div className="absolute inset-0 flex items-center justify-center">
           <img
-            src="/7.jpg"
+            src="/7.webp"
             alt=""
             className="h-full w-full object-cover md:object-contain object-center"
           />
         </div>   <div className="absolute inset-0 flex items-center justify-center">
           <img
-            src="/6.jpg"
+            src="/6.webp"
             alt=""
             className="h-full w-full object-cover md:object-contain object-center"
           />
         </div>   <div className="absolute inset-0 flex items-center justify-center">
           <img
-            src="/5.jpg"
+            src="/5.webp"
             alt=""
             className="h-full w-full object-cover md:object-contain object-center"
           />
@@ -258,14 +258,14 @@ export default function Invite() {
         <div className="image_grid h-[30%] shrink-0 grid grid-cols-2 grid-rows-2 gap-1.5 p-2">
           <div className="col-span-1 row-span-2 relative overflow-hidden rounded-xl min-h-0 min-w-0 border border-white/10">
             <img
-              src="/3.jpg"
+              src="/3.webp"
               alt=""
               className="h-full w-full object-cover object-center"
             />
           </div>
           <div className="col-span-1 row-span-2 relative overflow-hidden rounded-xl min-h-0 min-w-0 border border-white/10">
             <img
-              src="/8.jpg"
+              src="/8.webp"
               alt=""
               className="h-full w-full object-cover object-center"
             />
