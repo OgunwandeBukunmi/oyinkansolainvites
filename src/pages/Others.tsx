@@ -27,6 +27,7 @@ export default function Others() {
                             aria-hidden="true"
                         />
                     </header>
+                    <p>That means she didnt like you so sad, you're such a <span className='text-yellow-300'>bitch</span></p>
 
                     <div className="w-full max-w-sm px-5 py-5 rounded-2xl bg-white/10 backdrop-blur-sm border border-white/15 space-y-4">
                         <p className="text-sm sm:text-base text-white/85 leading-relaxed">
