@@ -285,7 +285,7 @@ export default function Invite() {
               aria-hidden="true"
             />
             <p ref={messageRef} className="text-md sm:text-base text-white/90 leading-relaxed max-w-md mx-auto">
-              {inviteInfo?.message}
+              {inviteInfo?.message} <br /> I want to invtie you to my birthay party that I don't even know of yet
             </p>
           </header>
 
