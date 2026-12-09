@@ -29,7 +29,7 @@ export default function Invite() {
   const navigate = useNavigate()
   const inviteCardRef = useRef<HTMLElement>(null)
   const [isDownloading, setIsDownloading] = useState(false)
-  const [inviteInfo, setInviteInfo] = useState(null)
+  const [inviteInfo, setInviteInfo] = useState<{ id: string, name: string, message: string, createdAt: Date }>(null)
   const [isLoading, setIsLoading] = useState(true)
   const [error, setError] = useState(null)
   const nameRef = useRef<HTMLHeadingElement>(null)
@@ -52,10 +52,12 @@ export default function Invite() {
           navigate("/noinvite")
           return
         }
-
+        const raw_data = docSnap.data()
         const data = {
           id: docSnap.id,
-          ...docSnap.data(),
+          name: raw_data.name,
+          message: raw_data.message,
+          createdAt: raw_data.createdAt,
         }
 
         console.log("Retrieved invite:", data)
@@ -194,6 +196,21 @@ export default function Invite() {
     } finally {
       setIsDownloading(false)
     }
+  }
+  if (isLoading) {
+    return (
+      <section className="min-h-dvh flex items-center justify-center bg-[#252321] text-white">
+        Loading invitation...
+      </section>
+    )
+  }
+
+  if (error || !inviteInfo) {
+    return (
+      <section className="min-h-dvh flex items-center justify-center bg-[#252321] text-white">
+        {error || "Invitation not found."}
+      </section>
+    )
   }
   return (
 
